@@ -1,0 +1,3 @@
+anthropic>=0.69
+# dev
+pytest>=8.0
